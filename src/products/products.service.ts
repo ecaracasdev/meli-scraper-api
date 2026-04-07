@@ -1,6 +1,6 @@
 // src/products/products.service.ts
 import { Injectable } from '@nestjs/common';
-import { scrapeMercadoLibre } from '../scrapper/meli.scrapper';
+import { scrapeMercadoLibre } from '../scraper/meli.scraper';
 
 @Injectable()
 export class ProductsService {
